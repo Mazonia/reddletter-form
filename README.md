@@ -1,13 +1,13 @@
-# Red Letter Gate registration
+# Red Letter Gate
 
-The registration page for Red Letter Gate, a capture-the-flag event run by Geek Byte and ssshhadesCTF. Players read the event details, register through the form and join the WhatsApp and Discord communities.
+The event page for Red Letter Gate, a capture-the-flag challenge run by Geek Byte and ssshhadesCTF. Players read the brief, submit their name, email, user flag and root flag through the form, and join the WhatsApp and Discord communities.
 
 [Open the page](https://redletterctf.geekbyte.tech/)
 
 ## How it works
 
 - A single static page: `index.html`, `style.css` and `script.js`.
-- The form submits to a Google Form, so responses land in the organisers' Google Sheet. There is no server and no API key in this repository.
+- The form submits to a Google Form, so submissions land in the organisers' Google Sheet. There is no server and no API key in this repository.
 - Links to the event's WhatsApp group, Discord server and LinkedIn pages.
 
 ## Run it locally
